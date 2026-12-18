@@ -81,11 +81,17 @@ queueing systems.
 
 <p align="left">
 <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white"/>
+<img src="https://img.shields.io/badge/RStudio-75AADB?style=for-the-badge&logo=rstudioide&logoColor=white"/>
+<img src="https://img.shields.io/badge/R_Markdown-276DC3?style=for-the-badge&logo=r&logoColor=white"/>
+<img src="https://img.shields.io/badge/Posit_Cloud-447099?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/MATLAB-E16737?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Wolfram_Mathematica-DD1100?style=for-the-badge&logo=wolframmathematica&logoColor=white"/>
 <img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white"/>
 <img src="https://img.shields.io/badge/Quarto-39729E?style=for-the-badge&logo=quarto&logoColor=white"/>
 <img src="https://img.shields.io/badge/Overleaf-47A141?style=for-the-badge&logo=overleaf&logoColor=white"/>
 <img src="https://img.shields.io/badge/GeoGebra-9999FF?style=for-the-badge&logo=geogebra&logoColor=white"/>
+<img src="https://img.shields.io/badge/PhET_Interactive_Simulations-1565C0?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </p>
 
