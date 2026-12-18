@@ -36,8 +36,8 @@ education, scientific modeling and computational methods.
 
 ### Applied Mathematics and Statistics
 
+- Abstract Algebra
 - Stochastic Processes
-- Queueing Theory
 - Mathematical and Statistical Modeling
 - Computational Simulation
 - Data Analysis
@@ -57,6 +57,8 @@ education, scientific modeling and computational methods.
 - Virtual Learning Environments
 - Educational Technologies
 - Digital Teaching Resources
+- Artificial Intelligence in Education (AIED)
+- Generative AI in Teaching and Learning
 
 ## Current Research
 
@@ -73,7 +75,7 @@ queueing systems.
 - Linear Algebra
 - General Mathematics
 - Statistics
-- Physics and Science Education
+- Mathematics for Problem Solving
 
 ## Languages and Tools
 
