@@ -6,7 +6,7 @@ University Lecturer | Mathematics & Physics | Applied Statistics
 </h3>
 
 <p align="center">
-Science Education · E-learning · Stochastic Processes · Queueing Theory
+Applied Mathematics · Stochastic Processes · Science Education & Pedagogy · Virtual Laboratories · Artificial Intelligence in Education
 </p>
 
 ---
